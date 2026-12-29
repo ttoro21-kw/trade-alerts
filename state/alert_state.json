@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-29T11:00:34.740495-08:00",
+  "last_run": "2026-12-29T12:38:55.650057-08:00",
   "alerts_sent": {
     "2026-12-17": {
       "ASML": [
@@ -124,6 +124,23 @@
       ],
       "DRAM": [
         "3rd_forced"
+      ]
+    },
+    "2026-12-29": {
+      "NVDA": [
+        "3rd_add"
+      ],
+      "SOXL": [
+        "3rd_forced",
+        "3rd_add"
+      ],
+      "MU": [
+        "3rd_forced",
+        "3rd_add"
+      ],
+      "DRAM": [
+        "3rd_forced",
+        "3rd_add"
       ]
     }
   },
